@@ -6,6 +6,7 @@
   --rosa: #d8b9b3;
   --celeste: #b7cee3;
   --texto: #34191c;
+  --linea: #dccbb5;
 }
 
 /* Base de toda la página */
@@ -29,10 +30,46 @@ h2 {
   line-height: 1.1;
 }
 
+/* Encabezado */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  padding: 0 24px;
+  background-color: var(--crema);
+  border-bottom: 1px solid var(--linea);
+}
+
+.nombre {
+  font-weight: 600;
+  line-height: 44px;
+  text-decoration: none;
+}
+
+.boton-menu {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  color: inherit;
+  text-align: right;
+  cursor: pointer;
+}
+
+nav {
+  display: none;
+}
+
 /* Secciones */
 section,
 footer {
   padding: 56px 24px;
+  scroll-margin-top: 64px;
 }
 
 #inicio {
