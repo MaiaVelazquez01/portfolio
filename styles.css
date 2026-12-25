@@ -132,3 +132,49 @@ h1 {
 .frase {
   margin: 14px 0 0;
 }
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.boton-cv,
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  height: 52px;
+  border-radius: 12px;
+}
+
+.boton-cv {
+  flex: 1 1 130px;
+  gap: 8px;
+  background-color: var(--crema-claro);
+  color: var(--bordo);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.logo {
+  width: 52px;
+  border: 1.5px solid var(--borde-foto);
+}
+
+/* Celulares angostos */
+@media (max-width: 380px) {
+  .botones {
+    max-width: 172px;
+    margin: 28px auto 0;
+    row-gap: 16px;
+  }
+
+  .boton-cv {
+    flex-basis: 100%;
+  }
+}
