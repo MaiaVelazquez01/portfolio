@@ -11,6 +11,8 @@
   --bordo-medio: #6a2931;
   --borde-boton: #b9a088;
   --borde-captura: #9dbedb;
+  --rojizo: #9c3f45;
+  --rosado: #f0c9c2;
 }
 
 /* Base de toda la página */
@@ -37,6 +39,34 @@ h2 {
   font-size: 35px;
   font-weight: 500;
   line-height: 1.1;
+}
+
+em {
+  color: var(--bordo-medio);
+  font-family: "DM Serif Display", serif;
+  font-size: 1.1em;
+  font-weight: 400;
+}
+
+h2 em {
+  font-size: 1.16em;
+}
+
+#proyectos h2 em,
+#contacto h2 em {
+  font-size: 1.2em;
+}
+
+.rojizo {
+  color: var(--rojizo);
+}
+
+#inicio em {
+  color: var(--rosado);
+}
+
+#contacto em {
+  color: inherit;
 }
 
 /* Encabezado */
