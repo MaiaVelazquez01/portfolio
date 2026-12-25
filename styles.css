@@ -1,0 +1,50 @@
+/* Colores */
+:root {
+  --bordo: #531b24;
+  --crema: #f3ece2;
+  --crema-claro: #fbf7f0;
+  --rosa: #d8b9b3;
+  --celeste: #b7cee3;
+  --texto: #34191c;
+}
+
+/* Base de toda la página */
+body {
+  margin: 0;
+  background-color: var(--crema);
+  color: var(--texto);
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+a {
+  color: inherit;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: 35px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+/* Secciones */
+section,
+footer {
+  padding: 56px 24px;
+}
+
+#inicio {
+  background-color: var(--bordo);
+  color: var(--crema-claro);
+}
+
+#como-trabajo {
+  background-color: var(--rosa);
+}
+
+#contacto {
+  background-color: var(--celeste);
+  color: var(--bordo);
+}
