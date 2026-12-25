@@ -7,6 +7,7 @@
   --celeste: #b7cee3;
   --texto: #34191c;
   --linea: #dccbb5;
+  --borde-foto: #c8a49f;
 }
 
 /* Base de toda la página */
@@ -84,4 +85,50 @@ footer {
 #contacto {
   background-color: var(--celeste);
   color: var(--bordo);
+}
+
+/* Hero */
+#inicio {
+  padding: 36px 24px 48px;
+  text-align: center;
+}
+
+#inicio img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 28px;
+  border: 6px solid var(--borde-foto);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h1 {
+  margin: 0;
+}
+
+.saludo {
+  display: block;
+  font-size: 27px;
+  line-height: 38px;
+  text-transform: uppercase;
+}
+
+.nombre-grande {
+  display: block;
+  font-family: "DM Serif Display", serif;
+  font-size: min(46px, 11.8vw);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 58px;
+}
+
+.rol {
+  margin: 14px 0 0;
+  font-size: min(14.5px, 3.7vw);
+  font-weight: 600;
+}
+
+.frase {
+  margin: 14px 0 0;
 }
