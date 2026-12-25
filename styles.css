@@ -183,6 +183,35 @@ h1 {
   line-height: 1.3;
 }
 
+/* Cómo trabajo */
+#como-trabajo h2 {
+  margin-bottom: 42px;
+}
+
+.tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tarjeta {
+  padding: 22px 20px;
+  border-radius: 14px;
+  background-color: var(--crema-claro);
+  box-shadow: 0 2px 8px rgba(83, 27, 36, 0.1);
+}
+
+.tarjeta h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.tarjeta p {
+  margin: 8px 0 0;
+}
+
 /* Celulares angostos */
 @media (max-width: 380px) {
   .botones {
