@@ -474,4 +474,22 @@ h1 {
     flex: none;
     padding: 0 30px;
   }
+
+  #sobre-mi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+
+  #sobre-mi p {
+    margin-top: 18px;
+  }
+
+  #sobre-mi .pregunta {
+    font-size: min(34px, 2.7vw);
+  }
+
+  .sobre-mi-texto {
+    align-self: end;
+  }
 }
