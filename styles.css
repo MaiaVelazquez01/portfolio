@@ -427,4 +427,51 @@ h1 {
     line-height: 44px;
     text-decoration: none;
   }
+
+  #inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 72px;
+    padding: 64px max(5vw, (100% - 1120px) / 2);
+    text-align: left;
+  }
+
+  #inicio img {
+    flex-shrink: 0;
+    width: 340px;
+    height: 340px;
+    margin: 0;
+  }
+
+  .saludo {
+    font-size: 38px;
+    line-height: 52px;
+  }
+
+  .nombre-grande {
+    font-size: min(92px, 5vw);
+    line-height: 80px;
+  }
+
+  .rol {
+    font-size: 20px;
+  }
+
+  .frase {
+    max-width: 28em;
+    margin: 18px 0 0;
+    font-size: 21px;
+  }
+
+  .botones {
+    justify-content: flex-start;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .boton-cv {
+    flex: none;
+    padding: 0 30px;
+  }
 }
