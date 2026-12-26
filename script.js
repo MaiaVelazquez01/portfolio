@@ -85,3 +85,32 @@ carruseles.forEach(function (carrusel) {
 
   capturas.addEventListener("scroll", marcarPunto);
 });
+
+// Nombre letra por letra
+const saludo = document.querySelector(".saludo");
+const nombreGrande = document.querySelector(".nombre-grande");
+const textoSaludo = saludo.textContent;
+const textoNombre = nombreGrande.textContent;
+const totalLetras = textoSaludo.length + textoNombre.length;
+const conAnimaciones = window.matchMedia("(prefers-reduced-motion: no-preference)").matches;
+let letras = 0;
+
+function mostrarLetras(elemento, texto, cantidad) {
+  const escritas = texto.slice(0, cantidad);
+  const faltan = texto.slice(cantidad);
+  elemento.innerHTML = escritas + '<span class="sin-escribir">' + faltan + "</span>";
+}
+
+function escribirNombre() {
+  mostrarLetras(saludo, textoSaludo, letras);
+  mostrarLetras(nombreGrande, textoNombre, Math.max(0, letras - textoSaludo.length));
+
+  if (letras < totalLetras) {
+    letras = letras + 1;
+    setTimeout(escribirNombre, 95);
+  }
+}
+
+if (conAnimaciones) {
+  escribirNombre();
+}

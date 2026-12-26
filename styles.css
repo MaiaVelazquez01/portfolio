@@ -187,6 +187,23 @@ h1 {
   line-height: 58px;
 }
 
+.sin-escribir {
+  color: transparent;
+}
+
+.sin-escribir:empty {
+  display: none;
+}
+
+.nombre-grande .sin-escribir::before {
+  content: "";
+  display: inline-block;
+  width: 3px;
+  height: 0.72em;
+  margin: 0 -7px 0 4px;
+  background-color: var(--borde-foto);
+}
+
 .rol {
   margin: 14px 0 0;
   font-size: min(14.5px, 3.7vw);
