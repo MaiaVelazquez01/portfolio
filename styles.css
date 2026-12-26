@@ -379,6 +379,52 @@ h1 {
   }
 }
 
+/* Celulares grandes */
+@media (min-width: 381px) and (max-width: 739px) {
+  .botones {
+    max-width: 342px;
+    margin: 28px auto 0;
+  }
+}
+
+/* Tablet */
+@media (min-width: 740px) and (max-width: 999px) {
+  #inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 56px 24px;
+    text-align: left;
+  }
+
+  #inicio img {
+    flex-shrink: 0;
+    width: 240px;
+    height: 240px;
+    margin: 0;
+  }
+
+  .nombre-grande {
+    font-size: 7vw;
+    line-height: 72px;
+  }
+
+  .rol {
+    font-size: 18px;
+  }
+
+  .botones {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .boton-cv {
+    flex: none;
+    padding: 0 16px;
+  }
+}
+
 /* Computadora */
 @media (min-width: 1000px) {
   body {
