@@ -423,6 +423,27 @@ h1 {
     flex: none;
     padding: 0 16px;
   }
+
+  .tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .links {
+    flex-direction: row;
+  }
+
+  .boton-proyecto {
+    flex: 1;
+  }
+
+  #contacto dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    grid-auto-flow: column;
+  }
 }
 
 /* Computadora */
