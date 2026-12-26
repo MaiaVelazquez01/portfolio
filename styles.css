@@ -15,6 +15,7 @@
   --rosado: #f0c9c2;
   --rosa-boton: #e3c3bd;
   --celeste-oscuro: #3f759f;
+  --punto: #d3bfae;
 }
 
 /* Base de toda la página */
@@ -279,6 +280,7 @@ h1 {
   display: flex;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
+  scrollbar-width: none;
   border: 1px solid var(--borde-captura);
   border-radius: 14px;
 }
@@ -289,6 +291,50 @@ h1 {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   scroll-snap-align: start;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .capturas {
+    scroll-behavior: smooth;
+  }
+}
+
+.controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.anterior,
+.siguiente {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  color: var(--bordo-medio);
+  cursor: pointer;
+}
+
+.puntos {
+  display: flex;
+  gap: 8px;
+}
+
+.punto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--punto);
+}
+
+.punto-activo {
+  background-color: var(--bordo-medio);
 }
 
 .proyecto h3 {

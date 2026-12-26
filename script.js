@@ -40,3 +40,48 @@ function pintarBarra() {
 
 window.addEventListener("scroll", pintarBarra);
 pintarBarra();
+
+// Carrusel de Proyectos
+const carruseles = document.querySelectorAll(".carrusel");
+
+carruseles.forEach(function (carrusel) {
+  const capturas = carrusel.querySelector(".capturas");
+  const anterior = carrusel.querySelector(".anterior");
+  const siguiente = carrusel.querySelector(".siguiente");
+  const puntos = carrusel.querySelectorAll(".punto");
+  const ultima = capturas.children.length - 1;
+
+  function capturaActual() {
+    return Math.round(capturas.scrollLeft / capturas.clientWidth);
+  }
+
+  function mostrar(numero) {
+    capturas.scrollTo({ left: numero * capturas.clientWidth });
+  }
+
+  function marcarPunto() {
+    puntos.forEach(function (punto) {
+      punto.classList.remove("punto-activo");
+    });
+
+    puntos[capturaActual()].classList.add("punto-activo");
+  }
+
+  siguiente.addEventListener("click", function () {
+    if (capturaActual() === ultima) {
+      mostrar(0);
+    } else {
+      mostrar(capturaActual() + 1);
+    }
+  });
+
+  anterior.addEventListener("click", function () {
+    if (capturaActual() === 0) {
+      mostrar(ultima);
+    } else {
+      mostrar(capturaActual() - 1);
+    }
+  });
+
+  capturas.addEventListener("scroll", marcarPunto);
+});
