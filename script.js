@@ -130,3 +130,19 @@ function dibujarTrazos() {
 
 window.addEventListener("scroll", dibujarTrazos);
 dibujarTrazos();
+
+// Tarjetas de Cómo trabajo
+const tarjetas = document.querySelectorAll(".tarjeta");
+
+function mostrarTarjetas() {
+  tarjetas.forEach(function (tarjeta) {
+    const altura = tarjeta.getBoundingClientRect().top;
+
+    if (altura < window.innerHeight * 0.85) {
+      tarjeta.classList.add("tarjeta-visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", mostrarTarjetas);
+mostrarTarjetas();

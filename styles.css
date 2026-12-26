@@ -327,6 +327,28 @@ h1 {
   margin: 8px 0 0;
 }
 
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .tarjeta {
+    opacity: 0;
+  }
+
+  .tarjeta-visible {
+    opacity: 1;
+    animation: aparecer 0.8s ease-out backwards;
+  }
+
+  .tarjeta-visible:nth-child(even) {
+    animation-delay: 0.15s;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
 /* Proyectos */
 #proyectos h2 {
   margin-bottom: 28px;
