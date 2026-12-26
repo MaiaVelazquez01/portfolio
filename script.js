@@ -114,3 +114,19 @@ function escribirNombre() {
 if (conAnimaciones) {
   escribirNombre();
 }
+
+// Trazos de crayón
+const trazos = document.querySelectorAll(".trazo");
+
+function dibujarTrazos() {
+  trazos.forEach(function (trazo) {
+    const altura = trazo.getBoundingClientRect().top;
+
+    if (altura < window.innerHeight * 0.58) {
+      trazo.classList.add("trazo-dibujado");
+    }
+  });
+}
+
+window.addEventListener("scroll", dibujarTrazos);
+dibujarTrazos();

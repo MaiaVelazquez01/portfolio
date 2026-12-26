@@ -78,6 +78,45 @@ h2 em {
   color: inherit;
 }
 
+/* Trazos de crayón */
+.con-trazo {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+
+.trazo {
+  position: absolute;
+  bottom: -0.4em;
+  left: -3%;
+  z-index: -1;
+  width: 96%;
+  height: 0.56em;
+  overflow: visible;
+}
+
+#como-trabajo .trazo {
+  bottom: -0.46em;
+  width: 105%;
+  height: 0.62em;
+}
+
+#proyectos .trazo {
+  left: 3%;
+  width: 90%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .trazo {
+    clip-path: inset(-60% 106% -60% -6%);
+    transition: clip-path 1s ease-out;
+  }
+
+  .trazo-dibujado {
+    clip-path: inset(-60% -6% -60% -6%);
+  }
+}
+
 /* Encabezado */
 header {
   position: sticky;
