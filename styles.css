@@ -506,4 +506,39 @@ h1 {
   .tarjeta {
     padding: 28px 24px;
   }
+
+  #proyectos h2 {
+    margin-bottom: 40px;
+  }
+
+  .proyectos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+
+  .proyecto {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .proyecto h3 {
+    font-size: 30px;
+  }
+
+  .etiquetas {
+    margin-top: auto;
+    padding-top: 18px;
+  }
+
+  .links {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .boton-proyecto {
+    flex: 1;
+    padding: 0 16px;
+    font-size: 16px;
+  }
 }
