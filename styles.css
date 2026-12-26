@@ -367,6 +367,67 @@ h1 {
   text-decoration: none;
 }
 
+/* Menú de celular y tablet */
+.cruz {
+  display: none;
+}
+
+@media (max-width: 999px) {
+  nav {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    display: flex;
+    flex-direction: column;
+    justify-content: safe center;
+    gap: 6px;
+    padding: 88px 24px 48px;
+    overflow-y: auto;
+    background-color: var(--celeste);
+    visibility: hidden;
+    transform: translateX(100%);
+  }
+
+  nav a {
+    padding: 14px 0;
+    color: var(--bordo);
+    font-family: "DM Serif Display", serif;
+    font-size: 42px;
+    font-style: italic;
+    line-height: 1.15;
+    text-decoration: none;
+  }
+
+  .menu-abierto {
+    border-color: var(--celeste);
+    background-color: var(--celeste);
+    color: var(--bordo);
+  }
+
+  .menu-abierto nav {
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .menu-abierto .rayitas {
+    display: none;
+  }
+
+  .menu-abierto .cruz {
+    display: block;
+  }
+}
+
+@media (max-width: 999px) and (prefers-reduced-motion: no-preference) {
+  header {
+    transition: background-color 0.35s ease-out, border-color 0.35s ease-out;
+  }
+
+  nav {
+    transition: transform 0.35s ease-out, visibility 0.35s;
+  }
+}
+
 /* Celulares angostos */
 @media (max-width: 380px) {
   .botones {
