@@ -541,4 +541,15 @@ h1 {
     padding: 0 16px;
     font-size: 16px;
   }
+
+  #contacto {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  #contacto dl {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+  }
 }
