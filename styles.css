@@ -647,3 +647,25 @@ h1 {
     color: var(--bordo);
   }
 }
+
+/* Movimientos al pasar el mouse */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tarjeta {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 14px rgba(83, 27, 36, 0.2);
+  }
+
+  .boton-cv:hover .flecha {
+    animation: bajar 0.55s ease;
+  }
+}
+
+@keyframes bajar {
+  50% {
+    transform: translateY(3px);
+  }
+}
