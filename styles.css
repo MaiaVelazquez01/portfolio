@@ -13,6 +13,8 @@
   --borde-captura: #9dbedb;
   --rojizo: #9c3f45;
   --rosado: #f0c9c2;
+  --rosa-boton: #e3c3bd;
+  --celeste-oscuro: #3f759f;
 }
 
 /* Base de toda la página */
@@ -618,5 +620,30 @@ h1 {
     flex-direction: row;
     justify-content: space-between;
     gap: 40px;
+  }
+}
+
+/* Efectos al pasar el mouse */
+@media (hover: hover) {
+  nav a,
+  .boton-cv,
+  .logo,
+  .boton-proyecto {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: var(--celeste-oscuro);
+  }
+
+  .boton-cv:hover {
+    background-color: var(--rosa-boton);
+  }
+
+  .logo:hover,
+  .boton-proyecto:hover {
+    border-color: var(--celeste);
+    background-color: var(--celeste);
+    color: var(--bordo);
   }
 }
