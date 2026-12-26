@@ -364,8 +364,7 @@ h1 {
 }
 
 #contacto a {
-  text-decoration-color: var(--bordo-medio);
-  text-underline-offset: 5px;
+  text-decoration: none;
 }
 
 /* Celulares angostos */
@@ -645,6 +644,11 @@ h1 {
     border-color: var(--celeste);
     background-color: var(--celeste);
     color: var(--bordo);
+  }
+
+  #contacto a:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
   }
 }
 
