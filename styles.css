@@ -106,6 +106,23 @@ nav {
   display: none;
 }
 
+/* Encabezado después del Hero */
+header {
+  transition: background-color 0.35s ease-out, border-color 0.35s ease-out;
+}
+
+.nombre,
+.boton-menu {
+  transition: color 0.35s ease-out;
+}
+
+.barra-bordo {
+  border-color: var(--bordo);
+  background-color: var(--bordo);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  color: var(--crema-claro);
+}
+
 /* Secciones */
 section,
 footer {
@@ -419,10 +436,6 @@ h1 {
 }
 
 @media (max-width: 999px) and (prefers-reduced-motion: no-preference) {
-  header {
-    transition: background-color 0.35s ease-out, border-color 0.35s ease-out;
-  }
-
   nav {
     transition: transform 0.35s ease-out, visibility 0.35s;
   }
@@ -710,6 +723,12 @@ h1 {
   #contacto a:hover {
     text-decoration: underline;
     text-underline-offset: 5px;
+  }
+}
+
+@media (hover: hover) and (min-width: 1000px) {
+  .barra-bordo nav a:hover {
+    color: var(--celeste);
   }
 }
 

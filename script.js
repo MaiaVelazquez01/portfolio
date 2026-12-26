@@ -24,3 +24,19 @@ botonMenu.addEventListener("click", function () {
 linksEncabezado.forEach(function (link) {
   link.addEventListener("click", cerrarMenu);
 });
+
+// Barra bordó después del Hero
+const hero = document.querySelector("#inicio");
+
+function pintarBarra() {
+  const finalDelHero = hero.getBoundingClientRect().bottom;
+
+  if (finalDelHero <= encabezado.offsetHeight) {
+    encabezado.classList.add("barra-bordo");
+  } else {
+    encabezado.classList.remove("barra-bordo");
+  }
+}
+
+window.addEventListener("scroll", pintarBarra);
+pintarBarra();
